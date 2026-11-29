@@ -1,6 +1,6 @@
 {
- "name": "全记",
- "short_name": "全记",
+ "name": "雨记",
+ "short_name": "雨记",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
